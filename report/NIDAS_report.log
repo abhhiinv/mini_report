@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.13)  27 OCT 2026 16:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.13)  30 NOV 2026 11:01
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -467,19 +467,52 @@ Package caption Info: End \AtBeginDocument code.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: includefoot 
+* h-part:(L,W,R)=(72.26999pt, 452.9679pt, 72.26999pt)
+* v-part:(T,H,B)=(50.58878pt, 743.8693pt, 50.58878pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=452.9679pt
+* \textheight=713.8693pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-21.68121pt
+* \headheight=0.0pt
+* \headsep=0.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
 <figures/mace_logo.png, id=1, 423.5825pt x 442.65375pt>
 File: figures/mace_logo.png Graphic file (type png)
 <use figures/mace_logo.png>
-Package pdftex.def Info: figures/mace_logo.png  used on input line 190.
+Package pdftex.def Info: figures/mace_logo.png  used on input line 191.
 (pdftex.def)             Requested size: 103.45868pt x 108.12054pt.
 [1
+
 
 {c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc} <./figures/mace_logo.png>]
 File: figures/mace_logo.png Graphic file (type png)
 <use figures/mace_logo.png>
-Package pdftex.def Info: figures/mace_logo.png  used on input line 219.
-(pdftex.def)             Requested size: 108.90727pt x 113.81102pt.
-LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line 232.
+Package pdftex.def Info: figures/mace_logo.png  used on input line 220.
+(pdftex.def)             Requested size: 98.01654pt x 102.43008pt.
+LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line 234.
  (c:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1ztmcm.fd
 File: ot1ztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OT1/ztmcm.
 )
@@ -487,15 +520,15 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `ztmcm' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line 232.
+LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line 234.
  (c:/texlive/2026/texmf-dist/tex/latex/psnfss/omlztmcm.fd
 File: omlztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OML/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line 232.
+LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line 234.
  (c:/texlive/2026/texmf-dist/tex/latex/psnfss/omsztmcm.fd
 File: omsztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMS/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line 232.
+LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line 234.
  (c:/texlive/2026/texmf-dist/tex/latex/psnfss/omxztmcm.fd
 File: omxztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMX/ztmcm.
 ) (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
@@ -503,16 +536,16 @@ File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 ) (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
-LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 232.
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 234.
  (c:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1ptm.fd
 File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
 )
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 232.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 234.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 232.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 234.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 232.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 234.
  [1] [1
 
 ] [2
@@ -540,18 +573,24 @@ Chapter 1.
 [1
 
 
+
 ]
 Chapter 2.
 [2
 
 ] [3] [4] [5]
-Underfull \hbox (badness 10000) in paragraph at lines 472--472
+Underfull \hbox (badness 10000) in paragraph at lines 475--475
 []|\T1/ptm/m/n/12 (+20) Model prun-ing/quantization for edge de-vices, over-sam-pling
  []
 
 [6] [7]
-Underfull \hbox (badness 7685) in paragraph at lines 496--496
+Underfull \hbox (badness 7685) in paragraph at lines 499--499
 \T1/ptm/m/n/12 (+20) Light-GBM, SVM) for net-work traf-fic
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 499--499
+\T1/ptm/m/n/12 (+20) Net-work Traf-fic Anomaly De-tec-tion:
  []
 
 [8
@@ -560,53 +599,53 @@ Underfull \hbox (badness 7685) in paragraph at lines 496--496
 
 ]
 Chapter 3.
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 530.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 533.
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 )
-Underfull \hbox (badness 6188) in paragraph at lines 530--531
+Underfull \hbox (badness 6188) in paragraph at lines 533--534
 []\T1/ptm/b/n/12 (+20) Normal Traf-fic: \T1/ptm/m/n/12 (+20) Merg-ing BE-NIGN from CIC-IDS2017 and be-nign from
  []
 
 [10
 
 ] [11] [12] [13]
-Underfull \hbox (badness 10000) in paragraph at lines 632--632
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
 \T1/ptm/m/n/10.95 (+20) Mea-sures pay-load vari-abil-ity across the
  []
 
 [14]
-Underfull \hbox (badness 10000) in paragraph at lines 665--665
+Underfull \hbox (badness 10000) in paragraph at lines 668--668
 []|\T1/ptm/m/n/10.95 (+20) Temporal
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 665--665
+Underfull \hbox (badness 10000) in paragraph at lines 668--668
 []|\T1/ptm/m/n/10.95 (+20) Standard de-vi-a-tion of inter-arrival times.
  []
 
 
-Underfull \hbox (badness 6625) in paragraph at lines 665--665
+Underfull \hbox (badness 6625) in paragraph at lines 668--668
 \T1/ptm/m/n/10.95 (+20) pack-ets. Di-ag-nos-tic of rapid-fire at-tack
  []
 
 
-Underfull \hbox (badness 5036) in paragraph at lines 665--665
+Underfull \hbox (badness 5036) in paragraph at lines 668--668
 []|\T1/ptm/m/n/10.95 (+20) Standard de-vi-a-tion of for-ward inter-arrival
  []
 
 [15]
-Underfull \hbox (badness 6063) in paragraph at lines 698--698
+Underfull \hbox (badness 6063) in paragraph at lines 701--701
 []|\T1/ptm/m/n/10.95 (+20) Total octets in for-ward trans-port head-ers.
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 698--698
+Underfull \hbox (badness 10000) in paragraph at lines 701--701
 []|\T1/ptm/m/n/10.95 (+20) Global mean packet size:
  []
 
 [16]
-Underfull \hbox (badness 5022) in paragraph at lines 731--731
+Underfull \hbox (badness 5022) in paragraph at lines 734--734
 \T1/ptm/m/n/10.95 (+20) ur-gent pay-load push in ac-tive ap-pli-ca-tion
  []
 
@@ -614,22 +653,22 @@ Underfull \hbox (badness 5022) in paragraph at lines 731--731
 <figures/fig3_1_feature_distribution.png, id=93, 722.7pt x 433.62pt>
 File: figures/fig3_1_feature_distribution.png Graphic file (type png)
 <use figures/fig3_1_feature_distribution.png>
-Package pdftex.def Info: figures/fig3_1_feature_distribution.png  used on input line 742.
+Package pdftex.def Info: figures/fig3_1_feature_distribution.png  used on input line 745.
 (pdftex.def)             Requested size: 430.31812pt x 258.18906pt.
  [18]
 <figures/class_distribution.png, id=97, 435.5472pt x 371.4678pt>
 File: figures/class_distribution.png Graphic file (type png)
 <use figures/class_distribution.png>
-Package pdftex.def Info: figures/class_distribution.png  used on input line 757.
+Package pdftex.def Info: figures/class_distribution.png  used on input line 760.
 (pdftex.def)             Requested size: 294.42636pt x 251.11537pt.
  [19 <./figures/fig3_1_feature_distribution.png>]
 <figures/fig3_3_correlation_matrix.png, id=102, 867.24pt x 722.7pt>
 File: figures/fig3_3_correlation_matrix.png Graphic file (type png)
 <use figures/fig3_3_correlation_matrix.png>
-Package pdftex.def Info: figures/fig3_3_correlation_matrix.png  used on input line 766.
+Package pdftex.def Info: figures/fig3_3_correlation_matrix.png  used on input line 769.
 (pdftex.def)             Requested size: 475.61766pt x 396.35039pt.
 
-Overfull \hbox (22.64977pt too wide) in paragraph at lines 766--767
+Overfull \hbox (22.64977pt too wide) in paragraph at lines 769--770
  [][] 
  []
 
@@ -637,62 +676,62 @@ Overfull \hbox (22.64977pt too wide) in paragraph at lines 766--767
 <figures/fig3_4_packet_length_mean.png, id=107, 570.6921pt x 425.9112pt>
 File: figures/fig3_4_packet_length_mean.png Graphic file (type png)
 <use figures/fig3_4_packet_length_mean.png>
-Package pdftex.def Info: figures/fig3_4_packet_length_mean.png  used on input line 775.
+Package pdftex.def Info: figures/fig3_4_packet_length_mean.png  used on input line 778.
 (pdftex.def)             Requested size: 430.31812pt x 321.1483pt.
  [21 <./figures/fig3_3_correlation_matrix.png>]
 <figures/fig3_4_flow_duration.png, id=112, 570.933pt x 425.9112pt>
 File: figures/fig3_4_flow_duration.png Graphic file (type png)
 <use figures/fig3_4_flow_duration.png>
-Package pdftex.def Info: figures/fig3_4_flow_duration.png  used on input line 784.
+Package pdftex.def Info: figures/fig3_4_flow_duration.png  used on input line 787.
 (pdftex.def)             Requested size: 430.31812pt x 321.02483pt.
  [22 <./figures/fig3_4_packet_length_mean.png>]
 <figures/fig3_4_flow_bytes_s.png, id=117, 570.933pt x 425.9112pt>
 File: figures/fig3_4_flow_bytes_s.png Graphic file (type png)
 <use figures/fig3_4_flow_bytes_s.png>
-Package pdftex.def Info: figures/fig3_4_flow_bytes_s.png  used on input line 793.
+Package pdftex.def Info: figures/fig3_4_flow_bytes_s.png  used on input line 796.
 (pdftex.def)             Requested size: 430.31812pt x 321.02483pt.
  [23 <./figures/fig3_4_flow_duration.png>]
 <figures/fig3_4_fwd_packet_length_mean.png, id=123, 570.6921pt x 425.9112pt>
 File: figures/fig3_4_fwd_packet_length_mean.png Graphic file (type png)
 <use figures/fig3_4_fwd_packet_length_mean.png>
-Package pdftex.def Info: figures/fig3_4_fwd_packet_length_mean.png  used on input line 802.
+Package pdftex.def Info: figures/fig3_4_fwd_packet_length_mean.png  used on input line 805.
 (pdftex.def)             Requested size: 430.31812pt x 321.1483pt.
  [24 <./figures/fig3_4_flow_bytes_s.png>]
 <figures/fig3_5_packet_length_mean_boxplot.png, id=128, 650.43pt x 361.35pt>
 File: figures/fig3_5_packet_length_mean_boxplot.png Graphic file (type png)
 <use figures/fig3_5_packet_length_mean_boxplot.png>
-Package pdftex.def Info: figures/fig3_5_packet_length_mean_boxplot.png  used on input line 811.
+Package pdftex.def Info: figures/fig3_5_packet_length_mean_boxplot.png  used on input line 814.
 (pdftex.def)             Requested size: 385.02547pt x 213.90593pt.
  [25 <./figures/fig3_4_fwd_packet_length_mean.png>]
 <figures/fig3_6_flow_duration_boxplot.png, id=133, 650.43pt x 361.35pt>
 File: figures/fig3_6_flow_duration_boxplot.png Graphic file (type png)
 <use figures/fig3_6_flow_duration_boxplot.png>
-Package pdftex.def Info: figures/fig3_6_flow_duration_boxplot.png  used on input line 820.
+Package pdftex.def Info: figures/fig3_6_flow_duration_boxplot.png  used on input line 823.
 (pdftex.def)             Requested size: 430.31812pt x 239.07068pt.
  [26 <./figures/fig3_5_packet_length_mean_boxplot.png>] [27 <./figures/fig3_6_flow_duration_boxplot.png>] [28]
 <figures/image7.png, id=145, 721.69624pt x 1088.065pt>
 File: figures/image7.png Graphic file (type png)
 <use figures/image7.png>
-Package pdftex.def Info: figures/image7.png  used on input line 851.
+Package pdftex.def Info: figures/image7.png  used on input line 854.
 (pdftex.def)             Requested size: 203.83417pt x 307.31253pt.
  [29 <./figures/image7.png>] [30]
 <figures/image8.png, id=156, 853.1875pt x 554.07pt>
 File: figures/image8.png Graphic file (type png)
 <use figures/image8.png>
-Package pdftex.def Info: figures/image8.png  used on input line 878.
+Package pdftex.def Info: figures/image8.png  used on input line 881.
 (pdftex.def)             Requested size: 385.02547pt x 250.04782pt.
  [31 <./figures/image8.png>] [32]
 <figures/nidas_workflow.pdf, id=165, 597.50786pt x 845.04686pt>
 File: figures/nidas_workflow.pdf Graphic file (type pdf)
 <use figures/nidas_workflow.pdf>
-Package pdftex.def Info: figures/nidas_workflow.pdf  used on input line 917.
+Package pdftex.def Info: figures/nidas_workflow.pdf  used on input line 920.
 (pdftex.def)             Requested size: 362.13612pt x 512.16399pt.
  [33] [34 <./figures/nidas_workflow.pdf>] [35] [36] [37] [38] [39]
 Chapter 4.
 <figures/screenshot_feat_preproc.png, id=217, 590.205pt x 503.8825pt>
 File: figures/screenshot_feat_preproc.png Graphic file (type png)
 <use figures/screenshot_feat_preproc.png>
-Package pdftex.def Info: figures/screenshot_feat_preproc.png  used on input line 1068.
+Package pdftex.def Info: figures/screenshot_feat_preproc.png  used on input line 1071.
 (pdftex.def)             Requested size: 317.07614pt x 270.70085pt.
 [40
 
@@ -700,15 +739,15 @@ Package pdftex.def Info: figures/screenshot_feat_preproc.png  used on input line
 <figures/image12.png, id=221, 521.95pt x 182.6825pt>
 File: figures/image12.png Graphic file (type png)
 <use figures/image12.png>
-Package pdftex.def Info: figures/image12.png  used on input line 1077.
+Package pdftex.def Info: figures/image12.png  used on input line 1080.
 (pdftex.def)             Requested size: 317.07614pt x 110.97899pt.
 <figures/image11.png, id=222, 542.025pt x 188.705pt>
 File: figures/image11.png Graphic file (type png)
 <use figures/image11.png>
-Package pdftex.def Info: figures/image11.png  used on input line 1078.
+Package pdftex.def Info: figures/image11.png  used on input line 1081.
 (pdftex.def)             Requested size: 317.07614pt x 110.3934pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1087--1088
+Underfull \hbox (badness 10000) in paragraph at lines 1090--1091
 []\T1/ptm/m/n/12 (+20) To ad-dress class im-bal-ance, bal-anced per-sample weights are com-puted us-ing
  []
 
@@ -716,37 +755,37 @@ Underfull \hbox (badness 10000) in paragraph at lines 1087--1088
 <figures/image13.png, id=227, 605.26125pt x 332.24126pt>
 File: figures/image13.png Graphic file (type png)
 <use figures/image13.png>
-Package pdftex.def Info: figures/image13.png  used on input line 1091.
+Package pdftex.def Info: figures/image13.png  used on input line 1094.
 (pdftex.def)             Requested size: 385.02547pt x 211.35106pt.
 <figures/image14.png, id=228, 884.30376pt x 203.76125pt>
 File: figures/image14.png Graphic file (type png)
 <use figures/image14.png>
-Package pdftex.def Info: figures/image14.png  used on input line 1092.
+Package pdftex.def Info: figures/image14.png  used on input line 1095.
 (pdftex.def)             Requested size: 452.9679pt x 104.3739pt.
  [42 <./figures/image13.png (PNG copy)> <./figures/image14.png (PNG copy)>]
 <figures/image15.png, id=232, 651.43375pt x 387.4475pt>
 File: figures/image15.png Graphic file (type png)
 <use figures/image15.png>
-Package pdftex.def Info: figures/image15.png  used on input line 1107.
+Package pdftex.def Info: figures/image15.png  used on input line 1110.
 (pdftex.def)             Requested size: 339.72592pt x 202.05914pt.
 <figures/image16.png, id=233, 764.8575pt x 529.98pt>
 File: figures/image16.png Graphic file (type png)
 <use figures/image16.png>
-Package pdftex.def Info: figures/image16.png  used on input line 1108.
+Package pdftex.def Info: figures/image16.png  used on input line 1111.
 (pdftex.def)             Requested size: 452.9679pt x 313.86615pt.
  [43 <./figures/image15.png (PNG copy)> <./figures/image16.png (PNG copy)>]
 <figures/image18.png, id=237, 787.94376pt x 523.9575pt>
 File: figures/image18.png Graphic file (type png)
 <use figures/image18.png>
-Package pdftex.def Info: figures/image18.png  used on input line 1117.
+Package pdftex.def Info: figures/image18.png  used on input line 1120.
 (pdftex.def)             Requested size: 430.31812pt x 286.1468pt.
 <figures/feature_importance_top20.png, id=238, 571.1739pt x 498.4221pt>
 File: figures/feature_importance_top20.png Graphic file (type png)
 <use figures/feature_importance_top20.png>
-Package pdftex.def Info: figures/feature_importance_top20.png  used on input line 1126.
+Package pdftex.def Info: figures/feature_importance_top20.png  used on input line 1129.
 (pdftex.def)             Requested size: 385.02547pt x 335.9869pt.
  [44 <./figures/image18.png (PNG copy)>] [45 <./figures/feature_importance_top20.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1162--1162
+Underfull \hbox (badness 10000) in paragraph at lines 1165--1165
 []|\T1/ptm/m/n/12 (+20) Milestone 6: Soft-Voting
  []
 
@@ -754,12 +793,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 1162--1162
 <figures/image20.png, id=249, 1149.29375pt x 307.1475pt>
 File: figures/image20.png Graphic file (type png)
 <use figures/image20.png>
-Package pdftex.def Info: figures/image20.png  used on input line 1175.
+Package pdftex.def Info: figures/image20.png  used on input line 1178.
 (pdftex.def)             Requested size: 452.9679pt x 121.05244pt.
 <figures/image19.png, id=250, 996.72375pt x 235.88126pt>
 File: figures/image19.png Graphic file (type png)
 <use figures/image19.png>
-Package pdftex.def Info: figures/image19.png  used on input line 1176.
+Package pdftex.def Info: figures/image19.png  used on input line 1179.
 (pdftex.def)             Requested size: 452.9679pt x 107.19656pt.
  [47 <./figures/image20.png (PNG copy)> <./figures/image19.png (PNG copy)>]
 Chapter 5.
@@ -769,13 +808,13 @@ Chapter 5.
 <figures/confusion_matrix.png, id=258, 437.2335pt x 426.393pt>
 File: figures/confusion_matrix.png Graphic file (type png)
 <use figures/confusion_matrix.png>
-Package pdftex.def Info: figures/confusion_matrix.png  used on input line 1220.
+Package pdftex.def Info: figures/confusion_matrix.png  used on input line 1223.
 (pdftex.def)             Requested size: 294.42636pt x 287.1327pt.
  [49 <./figures/confusion_matrix.png>]
 <figures/classification_heatmap.png, id=263, 422.5386pt x 281.3712pt>
 File: figures/classification_heatmap.png Graphic file (type png)
 <use figures/classification_heatmap.png>
-Package pdftex.def Info: figures/classification_heatmap.png  used on input line 1267.
+Package pdftex.def Info: figures/classification_heatmap.png  used on input line 1270.
 (pdftex.def)             Requested size: 294.42636pt x 196.06117pt.
  [50] [51 <./figures/classification_heatmap.png>] [52]
 Chapter 6.
@@ -785,12 +824,12 @@ Chapter 6.
 <figures/flow_prediction.png, id=284, 473.51906pt x 331.2375pt>
 File: figures/flow_prediction.png Graphic file (type png)
 <use figures/flow_prediction.png>
-Package pdftex.def Info: figures/flow_prediction.png  used on input line 1371.
+Package pdftex.def Info: figures/flow_prediction.png  used on input line 1374.
 (pdftex.def)             Requested size: 326.13744pt x 228.14471pt.
 <figures/dashboard1.png, id=285, 1445.4pt x 813.0375pt>
 File: figures/dashboard1.png Graphic file (type png)
 <use figures/dashboard1.png>
-Package pdftex.def Info: figures/dashboard1.png  used on input line 1379.
+Package pdftex.def Info: figures/dashboard1.png  used on input line 1382.
 (pdftex.def)             Requested size: 452.9679pt x 254.79314pt.
  [56 <./figures/flow_prediction.png>] [57 <./figures/dashboard1.png>]
 Chapter 7.
@@ -801,7 +840,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 <figures/repository.png, id=294, 886.06032pt x 622.57594pt>
 File: figures/repository.png Graphic file (type png)
 <use figures/repository.png>
-Package pdftex.def Info: figures/repository.png  used on input line 1417.
+Package pdftex.def Info: figures/repository.png  used on input line 1420.
 (pdftex.def)             Requested size: 385.02547pt x 270.53336pt.
 [58
 
@@ -820,7 +859,7 @@ Chapter 10.
 ] [65]
 Chapter 11.
 
-Underfull \hbox (badness 5490) in paragraph at lines 1562--1563
+Underfull \hbox (badness 5490) in paragraph at lines 1565--1566
 \T1/ptm/m/n/12 (+20) Dataset (CIC-IDS2017). Uni-ver-sity of New Brunswick. Avail-able from:
  []
 
@@ -833,18 +872,18 @@ L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 10214 strings out of 469472
- 164853 string characters out of 5469218
+ 10174 strings out of 469472
+ 164406 string characters out of 5469218
  607391 words of memory out of 5000000
- 38296 multiletter control sequences out of 15000+600000
- 723298 words of font info for 403 fonts, out of 8000000 for 9000
+ 38286 multiletter control sequences out of 15000+600000
+ 711793 words of font info for 382 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  67i,14n,77p,1128b,585s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/rsfs/rsfs10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/symbol/usyr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/symbol/usyr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on NIDAS_report.pdf (74 pages, 3263397 bytes).
+Output written on NIDAS_report.pdf (74 pages, 3262953 bytes).
 PDF statistics:
  388 PDF objects out of 1000 (max. 8388607)
  232 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 98450 words of extra memory for PDF output out of 106986 (max. 10000000)
+ 84114 words of extra memory for PDF output out of 89155 (max. 10000000)
 
